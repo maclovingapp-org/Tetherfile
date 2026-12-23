@@ -1,0 +1,5 @@
+// libmtp and libusb (LGPL 2.1, dynamically linked from Vendor/lib). See LICENSES.md.
+module CLibMTP [system] {
+    header "shim.h"
+    export *
+}

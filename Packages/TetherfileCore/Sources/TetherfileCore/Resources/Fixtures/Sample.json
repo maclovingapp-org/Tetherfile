@@ -1,0 +1,531 @@
+{
+ "format": 1,
+ "note": "Sample phones for development, tests and screenshots. Not real people or devices.",
+ "devices": [
+  {
+   "descriptor": {
+    "id": {
+     "raw": "fixture-phone-a"
+    },
+    "vendorID": 6353,
+    "productID": 20193,
+    "manufacturer": "Google",
+    "model": "Pixel 8",
+    "friendlyName": "Maya’s phone",
+    "serial": "FX8A-21C4-0091"
+   },
+   "storages": [
+    {
+     "id": 65537,
+     "name": "Internal shared storage",
+     "kind": "internal",
+     "capacity": 128000000000,
+     "free": 49300000000
+    }
+   ],
+   "objects": [
+    {
+     "id": 1,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Alarms",
+     "modified": "2026-03-11T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 2,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Android",
+     "modified": "2026-03-11T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 3,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Audiobooks",
+     "modified": "2026-03-11T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 4,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Documents",
+     "modified": "2026-03-11T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 5,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Download",
+     "modified": "2026-03-11T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 6,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Movies",
+     "modified": "2026-03-11T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 7,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Music",
+     "modified": "2026-03-11T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 8,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Notifications",
+     "modified": "2026-03-11T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 9,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Pictures",
+     "modified": "2026-03-11T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 10,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Podcasts",
+     "modified": "2026-03-11T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 11,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Recordings",
+     "modified": "2026-03-11T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 12,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Ringtones",
+     "modified": "2026-03-11T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 13,
+     "parent": 0,
+     "storage": 65537,
+     "name": "DCIM",
+     "modified": "2026-03-11T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 14,
+     "parent": 13,
+     "storage": 65537,
+     "name": ".thumbnails",
+     "modified": "2026-11-02T09:14:00Z",
+     "folder": true
+    },
+    {
+     "id": 15,
+     "parent": 5,
+     "storage": 65537,
+     "name": "Boarding pass LIS.pdf",
+     "modified": "2026-11-09T18:02:00Z",
+     "size": 184220
+    },
+    {
+     "id": 16,
+     "parent": 5,
+     "storage": 65537,
+     "name": "Kitchen plan v3.pdf",
+     "modified": "2026-11-06T12:44:00Z",
+     "size": 2381004
+    },
+    {
+     "id": 17,
+     "parent": 5,
+     "storage": 65537,
+     "name": "Field recordings.zip",
+     "modified": "2026-10-28T20:10:00Z",
+     "size": 86550112
+    },
+    {
+     "id": 18,
+     "parent": 5,
+     "storage": 65537,
+     "name": "Train timetable autumn.pdf",
+     "modified": "2026-10-21T07:31:00Z",
+     "size": 640512
+    },
+    {
+     "id": 19,
+     "parent": 5,
+     "storage": 65537,
+     "name": "tetherfile-sample.apk",
+     "modified": "2026-10-02T16:05:00Z",
+     "size": 24802133
+    },
+    {
+     "id": 20,
+     "parent": 5,
+     "storage": 65537,
+     "name": "Invoice 2026-114.pdf",
+     "modified": "2026-11-11T10:22:00Z",
+     "size": 92334
+    },
+    {
+     "id": 21,
+     "parent": 5,
+     "storage": 65537,
+     "name": "Packing list.txt",
+     "modified": "2026-11-10T21:40:00Z",
+     "size": 2048
+    },
+    {
+     "id": 22,
+     "parent": 6,
+     "storage": 65537,
+     "name": "Coast walk, full length.mp4",
+     "modified": "2026-08-16T19:05:00Z",
+     "size": 6560450944
+    },
+    {
+     "id": 23,
+     "parent": 6,
+     "storage": 65537,
+     "name": "Birthday toast.mp4",
+     "modified": "2026-07-03T21:12:00Z",
+     "size": 412331200
+    },
+    {
+     "id": 24,
+     "parent": 7,
+     "storage": 65537,
+     "name": "Morning platform.mp3",
+     "modified": "2026-05-01T10:00:00Z",
+     "size": 8211002
+    },
+    {
+     "id": 25,
+     "parent": 7,
+     "storage": 65537,
+     "name": "Night ferry.m4a",
+     "modified": "2026-05-02T10:00:00Z",
+     "size": 11532118
+    },
+    {
+     "id": 26,
+     "parent": 7,
+     "storage": 65537,
+     "name": "Slow river.flac",
+     "modified": "2026-05-03T10:00:00Z",
+     "size": 31220400
+    },
+    {
+     "id": 27,
+     "parent": 11,
+     "storage": 65537,
+     "name": "Interview notes.m4a",
+     "modified": "2026-11-08T15:00:00Z",
+     "size": 14400330
+    }
+   ],
+   "generators": [
+    {
+     "storage": 65537,
+     "path": [
+      "DCIM",
+      "Camera"
+     ],
+     "pattern": "PXL_{date}.jpg",
+     "count": 5000,
+     "sizeMin": 1900000,
+     "sizeMax": 4600000,
+     "start": "2026-11-12T17:40:00Z",
+     "step": -5400,
+     "alternate": {
+      "every": 14,
+      "pattern": "PXL_{date}.mp4",
+      "sizeMin": 18000000,
+      "sizeMax": 240000000
+     }
+    },
+    {
+     "storage": 65537,
+     "path": [
+      "Pictures",
+      "Screenshots"
+     ],
+     "pattern": "Screenshot_{date}.png",
+     "count": 46,
+     "sizeMin": 380000,
+     "sizeMax": 1400000,
+     "start": "2026-11-12T08:00:00Z",
+     "step": -86400
+    },
+    {
+     "storage": 65537,
+     "path": [
+      "Documents",
+      "Notes archive"
+     ],
+     "pattern": "Note {n:4}.txt",
+     "count": 3000,
+     "sizeMin": 900,
+     "sizeMax": 14000,
+     "start": "2026-01-02T09:00:00Z",
+     "step": 3600,
+     "subfolders": 30,
+     "subfolderPattern": "Notebook {n:2}"
+    }
+   ],
+   "timing": {
+    "listBase": 0.04,
+    "listPerItem": 0.00015,
+    "operation": 0.02,
+    "thumbnail": 0.01,
+    "bytesPerSecond": 38000000
+   },
+   "capabilities": {
+    "partialRead": true,
+    "thumbnails": true
+   }
+  },
+  {
+   "descriptor": {
+    "id": {
+     "raw": "fixture-tablet-b"
+    },
+    "vendorID": 1256,
+    "productID": 26720,
+    "manufacturer": "Samsung",
+    "model": "Galaxy Tab S9",
+    "friendlyName": "Studio tablet",
+    "serial": "R52W90TAB"
+   },
+   "attachedAtStart": false,
+   "renumberOnReconnect": true,
+   "storages": [
+    {
+     "id": 65537,
+     "name": "Internal storage",
+     "kind": "internal",
+     "capacity": 256000000000,
+     "free": 171000000000
+    },
+    {
+     "id": 131073,
+     "name": "SD card",
+     "kind": "removable",
+     "capacity": 64000000000,
+     "free": 38200000000
+    }
+   ],
+   "objects": [
+    {
+     "id": 1,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Documents",
+     "modified": "2025-12-01T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 2,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Download",
+     "modified": "2025-12-01T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 3,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Movies",
+     "modified": "2025-12-01T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 4,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Music",
+     "modified": "2025-12-01T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 5,
+     "parent": 0,
+     "storage": 65537,
+     "name": "Pictures",
+     "modified": "2025-12-01T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 6,
+     "parent": 0,
+     "storage": 65537,
+     "name": "DCIM",
+     "modified": "2025-12-01T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 7,
+     "parent": 1,
+     "storage": 65537,
+     "name": "Studio rota.pdf",
+     "modified": "2026-11-03T09:00:00Z",
+     "size": 311002
+    },
+    {
+     "id": 8,
+     "parent": 1,
+     "storage": 65537,
+     "name": "Moodboard notes.md",
+     "modified": "2026-11-05T11:20:00Z",
+     "size": 6120
+    },
+    {
+     "id": 9,
+     "parent": 2,
+     "storage": 65537,
+     "name": "Sketch exports.zip",
+     "modified": "2026-10-30T16:00:00Z",
+     "size": 142005220
+    },
+    {
+     "id": 10,
+     "parent": 0,
+     "storage": 131073,
+     "name": "DCIM",
+     "modified": "2025-06-01T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 11,
+     "parent": 0,
+     "storage": 131073,
+     "name": "Music",
+     "modified": "2025-06-01T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 12,
+     "parent": 0,
+     "storage": 131073,
+     "name": "Movies",
+     "modified": "2025-06-01T08:00:00Z",
+     "folder": true
+    },
+    {
+     "id": 13,
+     "parent": 12,
+     "storage": 131073,
+     "name": "Workshop recording.mp4",
+     "modified": "2026-09-14T13:00:00Z",
+     "size": 2811002331
+    },
+    {
+     "id": 14,
+     "parent": 11,
+     "storage": 131073,
+     "name": "Reference tracks",
+     "modified": "2026-11-02T09:14:00Z",
+     "folder": true
+    }
+   ],
+   "generators": [
+    {
+     "storage": 65537,
+     "path": [
+      "DCIM",
+      "Camera"
+     ],
+     "pattern": "{date}.jpg",
+     "count": 320,
+     "sizeMin": 2200000,
+     "sizeMax": 5100000,
+     "start": "2026-11-10T12:00:00Z",
+     "step": -7200
+    },
+    {
+     "storage": 131073,
+     "path": [
+      "DCIM",
+      "Camera"
+     ],
+     "pattern": "{date}.jpg",
+     "count": 120,
+     "sizeMin": 2200000,
+     "sizeMax": 5100000,
+     "start": "2025-08-10T12:00:00Z",
+     "step": -7200
+    }
+   ],
+   "timing": {
+    "listBase": 0.04,
+    "listPerItem": 0.00015,
+    "operation": 0.02,
+    "thumbnail": 0.01,
+    "bytesPerSecond": 38000000
+   },
+   "capabilities": {
+    "partialRead": true,
+    "thumbnails": true
+   }
+  },
+  {
+   "descriptor": {
+    "id": {
+     "raw": "fixture-phone-c"
+    },
+    "vendorID": 10864,
+    "productID": 61443,
+    "manufacturer": "OnePlus",
+    "model": "Nord",
+    "friendlyName": "Old phone",
+    "serial": "OP-NORD-7731"
+   },
+   "availability": "chargingOnly",
+   "attachedAtStart": false,
+   "storages": [
+    {
+     "id": 65537,
+     "name": "Internal shared storage",
+     "kind": "internal",
+     "capacity": 64000000000,
+     "free": 12000000000
+    }
+   ],
+   "objects": [
+    {
+     "id": 1,
+     "parent": 0,
+     "storage": 65537,
+     "name": "DCIM",
+     "folder": true,
+     "modified": "2024-01-01T00:00:00Z"
+    }
+   ],
+   "timing": {
+    "listBase": 0.04,
+    "listPerItem": 0.00015,
+    "operation": 0.02,
+    "thumbnail": 0.01,
+    "bytesPerSecond": 38000000
+   }
+  }
+ ]
+}

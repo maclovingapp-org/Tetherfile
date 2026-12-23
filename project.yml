@@ -1,0 +1,135 @@
+name: Tetherfile
+options:
+  bundleIdPrefix: com.macloving
+  deploymentTarget:
+    macOS: "26.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+  groupSortPosition: top
+  defaultConfig: Debug
+configFiles:
+  Debug: Config/Version.xcconfig
+  Release: Config/Version.xcconfig
+settings:
+  base:
+    ARCHS: arm64
+    EXCLUDED_ARCHS: x86_64
+    MACOSX_DEPLOYMENT_TARGET: "26.0"
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    SWIFT_UPCOMING_FEATURE_NONISOLATED_NONSENDING_BY_DEFAULT: YES
+    # Automatic signing with the stable Apple Development identity; the release script re-signs with Developer ID.
+    ENABLE_HARDENED_RUNTIME: YES
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: "Apple Development"
+    DEVELOPMENT_TEAM: ""
+    DEAD_CODE_STRIPPING: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+  configs:
+    Debug:
+      ONLY_ACTIVE_ARCH: YES
+    Release:
+      ONLY_ACTIVE_ARCH: NO
+      # No get-task-allow in shipping builds.
+      CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+      SWIFT_COMPILATION_MODE: wholemodule
+      DEPLOYMENT_POSTPROCESSING: YES
+
+packages:
+  TetherfileCore:
+    path: Packages/TetherfileCore
+  # The GitHub repository isn't readable from this Mac's account yet (see OWNER-TODO.md), so the local
+  # checkout (tag 0.6.0) is used, as Laterly does.
+  MaclovingKit:
+    url: https://github.com/maclovingapp-org/macloving-kit
+    from: 1.0.0
+
+targets:
+  Tetherfile:
+    type: application
+    platform: macOS
+    sources:
+      - path: App/Sources
+      - path: App/Resources
+    dependencies:
+      - package: TetherfileCore
+        product: TetherfileCore
+      - package: MaclovingKit
+        product: MaclovingKit
+      - package: MaclovingKit
+        product: MaclovingOnboarding
+      # libmtp and libusb (LGPL 2.1): dynamically linked and embedded, as built by script/build-vendor-libs.sh.
+      - framework: Vendor/lib/libmtp.9.dylib
+        embed: true
+        codeSign: true
+      - framework: Vendor/lib/libusb-1.0.0.dylib
+        embed: true
+        codeSign: true
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Tetherfile
+        CFBundleName: Tetherfile
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.utilities
+        LSMinimumSystemVersion: "26.0"
+        NSHumanReadableCopyright: "© 2026 Macloving, a Space Cherries LLC product. All rights reserved."
+        NSSupportsAutomaticTermination: false
+        NSSupportsSuddenTermination: false
+        # Sparkle runs through MaclovingKit, which sets the feed. The EdDSA key is in this Mac's Keychain
+        # (generate_keys --account tetherfile). Never change SUPublicEDKey once shipped.
+        SUPublicEDKey: iSYQ74buUhN0MzxuaTpfsGwOxM3TPL2ka/o57qiqdKo=
+        SUEnableAutomaticChecks: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.macloving.tetherfile
+        PRODUCT_NAME: Tetherfile
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        # No App Sandbox (owner decision, 14 Nov 2026; docs/DECISIONS.md, item 1). Hardened Runtime stays on.
+        ENABLE_APP_SANDBOX: NO
+        SWIFT_INCLUDE_PATHS: "$(SRCROOT)/Vendor/include/CLibMTP"
+        LIBRARY_SEARCH_PATHS: "$(SRCROOT)/Vendor/lib"
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks"
+        CODE_SIGN_ENTITLEMENTS: Config/Tetherfile.entitlements
+      configs:
+        Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+
+  TetherfileTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [App/Tests]
+    dependencies:
+      - target: Tetherfile
+      - package: TetherfileCore
+        product: TetherfileCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.macloving.tetherfile.tests
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Tetherfile.app/Contents/MacOS/Tetherfile"
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_INCLUDE_PATHS: "$(SRCROOT)/Vendor/include/CLibMTP"
+
+schemes:
+  Tetherfile:
+    build:
+      targets:
+        Tetherfile: all
+      # Tetherfile is Apple silicon only; Sparkle and Swift's back-deployment libraries ship Universal.
+      postActions:
+        - name: Thin embedded frameworks to arm64
+          script: '"$SRCROOT/script/thin-frameworks.sh"'
+          settingsTarget: Tetherfile
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - name: TetherfileTests
+    archive:
+      config: Release
+    profile:
+      config: Release

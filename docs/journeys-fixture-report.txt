@@ -1,0 +1,32 @@
+Tetherfile acceptance journeys (fixture), 11/14/2026, 1:40 AM
+PASS  1a phone appears within 2 s: 0.05 s
+PASS  1b locked phone shows the unlock page
+PASS  1c unlocking opens it
+PASS  1d tablet with internal storage and SD card: Internal storage, SD card
+PASS  1e SD card lists: 3 items
+PASS  5,000-photo folder lists: 0.84 s
+PASS  3a cancel halfway: Cancelled after 1,528 of 3,000 files
+PASS  3b retry finishes the rest: 3000 files
+PASS  3c clash asks: Note 0001.txt
+PASS  3d keep both for all
+PASS  3e 6,000 small files to the phone: 6000 files in 13 s
+PASS  4a first import: 46 of 46
+PASS  4b second import finds only the new one: Screenshot_20261113_120000.png
+PASS  5a cable pulled: copy stopped, nothing partial kept
+PASS  5b tab says disconnected
+PASS  5c after plugging in again, retry completes
+PASS  5d two devices at once
+PASS  6a charging-only page
+PASS  6b choosing File transfer connects
+PASS  6c unplugged with nothing running: tab closes
+PASS  6d held twice by another app: retried automatically
+PASS  6e held by another app: explained
+PASS  6f Try Again after release
+PASS  6g New Folder
+PASS  6h Rename
+PASS  6i Undo Rename
+PASS  6j Delete
+PASS  6k search through the whole phone: first match after 5.9 s, whole phone searched after 11.5 s
+PASS  6l Disconnect: safe to unplug
+PASS  6m unplugged after Disconnect: tab closes
+PASS  2  6 GB video to the phone and back, SHA-256 identical (core test with TETHERFILE_BIG=1, 54 s, fixture at unlimited speed)

@@ -1,0 +1,724 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0D5D45A52F2369B0C970853C /* FileGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05016EEC560288F1A892C6AC /* FileGridView.swift */; };
+		13FA9F6EBB26E48C92C1E395 /* LibMTPTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = E27EB50C3927E66A27B8DB45 /* LibMTPTransport.swift */; };
+		152DED8AD8476B2B91884299 /* libmtp.9.dylib in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 93451FED417A7ABA8FDBCE2C /* libmtp.9.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		159489DA7C1A20466230F47A /* ImportModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50B59EC470FF190622A9D306 /* ImportModel.swift */; };
+		1B3C6C4A3DFC1130437629D3 /* MaclovingOnboarding in Frameworks */ = {isa = PBXBuildFile; productRef = EFC2F0689FB3DCD01632C6F6 /* MaclovingOnboarding */; };
+		21F392F30ED548E3AE49785E /* Commands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36BF36B8ABF52E7721BA1CDB /* Commands.swift */; };
+		3235551F9380FD6524E7D214 /* Debug.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11362CD75677893803C72BF0 /* Debug.swift */; };
+		3445C2FEA92A2B99DE581E2C /* Support.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8A5591465FAC8534822AA73 /* Support.swift */; };
+		55247DDF0B134E6C87C1E6E6 /* MainWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1B9F33845A85EEBB78B8C58 /* MainWindow.swift */; };
+		55CE3E6C0CE3429E67E870B5 /* ImportSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95A40783CB40CDA9036D7082 /* ImportSheet.swift */; };
+		602AF8C0D92A97EF00274818 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F024356FE3205DD5244D4A93 /* DesignSystem.swift */; };
+		7483D56362E3438BC50C2C52 /* libmtp.9.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 93451FED417A7ABA8FDBCE2C /* libmtp.9.dylib */; };
+		772578A0717E36C1ACA31A67 /* TetherfileCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4EAB9C1D5734C7764AC4F1D5 /* TetherfileCore */; };
+		7B6DC30841B866270BBC8D44 /* libusb-1.0.0.dylib in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 4F9C522E45183267E445A1B6 /* libusb-1.0.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7EC3D1A88837AC9C57AE50FF /* BrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 624DEFE4F18007619FA248EC /* BrowserView.swift */; };
+		8698CC9E6BCD9E555D566392 /* FileListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF6C65E2958C2FDF7A42092A /* FileListView.swift */; };
+		8DB82F2114D45A1A913D54EA /* MaclovingKit in Frameworks */ = {isa = PBXBuildFile; productRef = 14941E50021D4ED4F192E082 /* MaclovingKit */; };
+		926E30A3904F64979F4D52A8 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F73C659FA1E176456EAF22D8 /* SettingsView.swift */; };
+		98749F797A87FA814C01152C /* DeviceTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AD6F26436DB18070646FA79 /* DeviceTab.swift */; };
+		9C1FAD21DDBDA2A8F1C542C5 /* FileDragAndDrop.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E28C1EE95573F2DCA2867B2 /* FileDragAndDrop.swift */; };
+		9CA22307AE32404AB2AFEB15 /* BrowserModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EA214F59177F09BD439AFFF /* BrowserModel.swift */; };
+		9F1FA136D1973212082C7E2E /* TetherfileCore in Frameworks */ = {isa = PBXBuildFile; productRef = 1EB3D9B165C26A2F500EF9C3 /* TetherfileCore */; };
+		A44002207498159E844AA826 /* AppModel+Actions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 377ABC009E07F33B928AFAA6 /* AppModel+Actions.swift */; };
+		AB959E4D022657BAAA8AE882 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB8FBA06D91590DDB341E0E4 /* AppModel.swift */; };
+		BDAED72732F9BEB80E2F03B5 /* TetherfileApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABA7A00545B503B89AA555BB /* TetherfileApp.swift */; };
+		D30E5F8BB001C039E05BD83D /* StatusPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C96D814A4C97CC33A2C0A0 /* StatusPages.swift */; };
+		DDC68FD4E050814B872F5E29 /* Onboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C71646A8762934CC7642BB9 /* Onboarding.swift */; };
+		DE1DF1BACDDB9F719FF5A1A7 /* libusb-1.0.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 4F9C522E45183267E445A1B6 /* libusb-1.0.0.dylib */; };
+		E344DCEA690B5199299FCE75 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C1831630C31880D66BD3AB2 /* Components.swift */; };
+		F2F4A5AC0582A191FC3582BB /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 8962F76A9CACAE0B76045369 /* AppIcon.icon */; };
+		F4575320B4E420BC6A09B8E3 /* AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76B97ED21C2CD60C5FB32899 /* AppTests.swift */; };
+		F9703D938E8E25EDE804FEA5 /* TransfersPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4BE1F66DCBFA6F2373B4C9A /* TransfersPanel.swift */; };
+		FB62905C96E5422AB2AD0C29 /* Glyphs.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0D3AE9595733A7AB45E5E1E /* Glyphs.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3D4E509379848073271BB296 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 21E8C351CD54B5B024832B7B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F0EDDB184147523A5CDA77E0;
+			remoteInfo = Tetherfile;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		EC8562E02DD89014A4108EC7 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				152DED8AD8476B2B91884299 /* libmtp.9.dylib in Embed Frameworks */,
+				7B6DC30841B866270BBC8D44 /* libusb-1.0.0.dylib in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		05016EEC560288F1A892C6AC /* FileGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileGridView.swift; sourceTree = "<group>"; };
+		0C1831630C31880D66BD3AB2 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		11362CD75677893803C72BF0 /* Debug.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Debug.swift; sourceTree = "<group>"; };
+		1EA214F59177F09BD439AFFF /* BrowserModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserModel.swift; sourceTree = "<group>"; };
+		2DCECF208F379AC8B6EB8845 /* Tetherfile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Tetherfile.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E28C1EE95573F2DCA2867B2 /* FileDragAndDrop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileDragAndDrop.swift; sourceTree = "<group>"; };
+		36BF36B8ABF52E7721BA1CDB /* Commands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Commands.swift; sourceTree = "<group>"; };
+		377ABC009E07F33B928AFAA6 /* AppModel+Actions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppModel+Actions.swift"; sourceTree = "<group>"; };
+		3C71646A8762934CC7642BB9 /* Onboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Onboarding.swift; sourceTree = "<group>"; };
+		41C96D814A4C97CC33A2C0A0 /* StatusPages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusPages.swift; sourceTree = "<group>"; };
+		4F9C522E45183267E445A1B6 /* libusb-1.0.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libusb-1.0.0.dylib"; path = "Vendor/lib/libusb-1.0.0.dylib"; sourceTree = "<group>"; };
+		50B59EC470FF190622A9D306 /* ImportModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportModel.swift; sourceTree = "<group>"; };
+		5AD6F26436DB18070646FA79 /* DeviceTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceTab.swift; sourceTree = "<group>"; };
+		624DEFE4F18007619FA248EC /* BrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserView.swift; sourceTree = "<group>"; };
+		76B97ED21C2CD60C5FB32899 /* AppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTests.swift; sourceTree = "<group>"; };
+		7CD5A9B9C8BFB2F6C61A4E2E /* TetherfileCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = TetherfileCore; path = Packages/TetherfileCore; sourceTree = SOURCE_ROOT; };
+		88B8925984673C5BAF1CE94E /* TetherfileTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TetherfileTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8962F76A9CACAE0B76045369 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		93451FED417A7ABA8FDBCE2C /* libmtp.9.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libmtp.9.dylib; path = Vendor/lib/libmtp.9.dylib; sourceTree = "<group>"; };
+		95A40783CB40CDA9036D7082 /* ImportSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportSheet.swift; sourceTree = "<group>"; };
+		A0B879722523B58C46442F1A /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Version.xcconfig; sourceTree = "<group>"; };
+		ABA7A00545B503B89AA555BB /* TetherfileApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TetherfileApp.swift; sourceTree = "<group>"; };
+		B0D3AE9595733A7AB45E5E1E /* Glyphs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Glyphs.swift; sourceTree = "<group>"; };
+		CF6C65E2958C2FDF7A42092A /* FileListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileListView.swift; sourceTree = "<group>"; };
+		D4BE1F66DCBFA6F2373B4C9A /* TransfersPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransfersPanel.swift; sourceTree = "<group>"; };
+		DB8FBA06D91590DDB341E0E4 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		E27EB50C3927E66A27B8DB45 /* LibMTPTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibMTPTransport.swift; sourceTree = "<group>"; };
+		F024356FE3205DD5244D4A93 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		F1B9F33845A85EEBB78B8C58 /* MainWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindow.swift; sourceTree = "<group>"; };
+		F73C659FA1E176456EAF22D8 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F8A5591465FAC8534822AA73 /* Support.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Support.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3BB0A7757F5E27002419666E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F1FA136D1973212082C7E2E /* TetherfileCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DF68A6241C6CF486C86E5D2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				772578A0717E36C1ACA31A67 /* TetherfileCore in Frameworks */,
+				8DB82F2114D45A1A913D54EA /* MaclovingKit in Frameworks */,
+				1B3C6C4A3DFC1130437629D3 /* MaclovingOnboarding in Frameworks */,
+				7483D56362E3438BC50C2C52 /* libmtp.9.dylib in Frameworks */,
+				DE1DF1BACDDB9F719FF5A1A7 /* libusb-1.0.0.dylib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		07343B8573AD55ACD20FD6DB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				36BF36B8ABF52E7721BA1CDB /* Commands.swift */,
+				11362CD75677893803C72BF0 /* Debug.swift */,
+				3C71646A8762934CC7642BB9 /* Onboarding.swift */,
+				ABA7A00545B503B89AA555BB /* TetherfileApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		18D290995D1EE22D237C24EA /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				07343B8573AD55ACD20FD6DB /* App */,
+				96908A6F22B7854BA031EFA0 /* Browser */,
+				415C7CEFE71E8816E9692086 /* Design */,
+				8BB2A0F2AD7070E7E4956DCE /* Model */,
+				D7877EB51C011DBED0DC7A4C /* MTP */,
+				F8F395A0CBE6BE385782062B /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		39B87E6F4DE5A953C772D738 = {
+			isa = PBXGroup;
+			children = (
+				45D2C11689F2288FA9B44C3C /* App */,
+				C6966E72DB18BF3247431394 /* Config */,
+				5D801AEDD087878A8142A63B /* Packages */,
+				B73231EF85E84F94A5BC77F3 /* Frameworks */,
+				F4E4B8F1727A53DDCA011DCA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		415C7CEFE71E8816E9692086 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				0C1831630C31880D66BD3AB2 /* Components.swift */,
+				F024356FE3205DD5244D4A93 /* DesignSystem.swift */,
+				B0D3AE9595733A7AB45E5E1E /* Glyphs.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		45D2C11689F2288FA9B44C3C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				E702D45BAF446A847CBEB01A /* Resources */,
+				18D290995D1EE22D237C24EA /* Sources */,
+				DAF91258A8D5FE5F71546C77 /* Tests */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		5D801AEDD087878A8142A63B /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				7CD5A9B9C8BFB2F6C61A4E2E /* TetherfileCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		8BB2A0F2AD7070E7E4956DCE /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				DB8FBA06D91590DDB341E0E4 /* AppModel.swift */,
+				377ABC009E07F33B928AFAA6 /* AppModel+Actions.swift */,
+				1EA214F59177F09BD439AFFF /* BrowserModel.swift */,
+				5AD6F26436DB18070646FA79 /* DeviceTab.swift */,
+				50B59EC470FF190622A9D306 /* ImportModel.swift */,
+				F8A5591465FAC8534822AA73 /* Support.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		96908A6F22B7854BA031EFA0 /* Browser */ = {
+			isa = PBXGroup;
+			children = (
+				2E28C1EE95573F2DCA2867B2 /* FileDragAndDrop.swift */,
+				05016EEC560288F1A892C6AC /* FileGridView.swift */,
+				CF6C65E2958C2FDF7A42092A /* FileListView.swift */,
+			);
+			path = Browser;
+			sourceTree = "<group>";
+		};
+		B73231EF85E84F94A5BC77F3 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				93451FED417A7ABA8FDBCE2C /* libmtp.9.dylib */,
+				4F9C522E45183267E445A1B6 /* libusb-1.0.0.dylib */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		C6966E72DB18BF3247431394 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				A0B879722523B58C46442F1A /* Version.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		D7877EB51C011DBED0DC7A4C /* MTP */ = {
+			isa = PBXGroup;
+			children = (
+				E27EB50C3927E66A27B8DB45 /* LibMTPTransport.swift */,
+			);
+			path = MTP;
+			sourceTree = "<group>";
+		};
+		DAF91258A8D5FE5F71546C77 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				76B97ED21C2CD60C5FB32899 /* AppTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		E702D45BAF446A847CBEB01A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8962F76A9CACAE0B76045369 /* AppIcon.icon */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		F4E4B8F1727A53DDCA011DCA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2DCECF208F379AC8B6EB8845 /* Tetherfile.app */,
+				88B8925984673C5BAF1CE94E /* TetherfileTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F8F395A0CBE6BE385782062B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				624DEFE4F18007619FA248EC /* BrowserView.swift */,
+				95A40783CB40CDA9036D7082 /* ImportSheet.swift */,
+				F1B9F33845A85EEBB78B8C58 /* MainWindow.swift */,
+				F73C659FA1E176456EAF22D8 /* SettingsView.swift */,
+				41C96D814A4C97CC33A2C0A0 /* StatusPages.swift */,
+				D4BE1F66DCBFA6F2373B4C9A /* TransfersPanel.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2D293834807E51EE4B9AB160 /* TetherfileTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AE227B398326A68EB3656C55 /* Build configuration list for PBXNativeTarget "TetherfileTests" */;
+			buildPhases = (
+				3A9C65BB4EBFE0DFE8964818 /* Sources */,
+				3BB0A7757F5E27002419666E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B6E86C57162D2F3CC6671735 /* PBXTargetDependency */,
+			);
+			name = TetherfileTests;
+			packageProductDependencies = (
+				1EB3D9B165C26A2F500EF9C3 /* TetherfileCore */,
+			);
+			productName = TetherfileTests;
+			productReference = 88B8925984673C5BAF1CE94E /* TetherfileTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F0EDDB184147523A5CDA77E0 /* Tetherfile */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9B9C3BAF1E01AF980726D303 /* Build configuration list for PBXNativeTarget "Tetherfile" */;
+			buildPhases = (
+				CB37D3D1AA0F96B2253127BF /* Sources */,
+				8872F9FD9E36A407223614C2 /* Resources */,
+				7DF68A6241C6CF486C86E5D2 /* Frameworks */,
+				EC8562E02DD89014A4108EC7 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Tetherfile;
+			packageProductDependencies = (
+				4EAB9C1D5734C7764AC4F1D5 /* TetherfileCore */,
+				14941E50021D4ED4F192E082 /* MaclovingKit */,
+				EFC2F0689FB3DCD01632C6F6 /* MaclovingOnboarding */,
+			);
+			productName = Tetherfile;
+			productReference = 2DCECF208F379AC8B6EB8845 /* Tetherfile.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		21E8C351CD54B5B024832B7B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2D293834807E51EE4B9AB160 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					F0EDDB184147523A5CDA77E0 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 4E28D7B8833F47FB7E9DF30D /* Build configuration list for PBXProject "Tetherfile" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 39B87E6F4DE5A953C772D738;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6E3B2240FE4B8A72D412693A /* XCRemoteSwiftPackageReference "macloving-kit" */,
+				ECD2A8709A72D8A9FB527DC7 /* XCLocalSwiftPackageReference "Packages/TetherfileCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F4E4B8F1727A53DDCA011DCA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F0EDDB184147523A5CDA77E0 /* Tetherfile */,
+				2D293834807E51EE4B9AB160 /* TetherfileTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8872F9FD9E36A407223614C2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2F4A5AC0582A191FC3582BB /* AppIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3A9C65BB4EBFE0DFE8964818 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4575320B4E420BC6A09B8E3 /* AppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB37D3D1AA0F96B2253127BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A44002207498159E844AA826 /* AppModel+Actions.swift in Sources */,
+				AB959E4D022657BAAA8AE882 /* AppModel.swift in Sources */,
+				9CA22307AE32404AB2AFEB15 /* BrowserModel.swift in Sources */,
+				7EC3D1A88837AC9C57AE50FF /* BrowserView.swift in Sources */,
+				21F392F30ED548E3AE49785E /* Commands.swift in Sources */,
+				E344DCEA690B5199299FCE75 /* Components.swift in Sources */,
+				3235551F9380FD6524E7D214 /* Debug.swift in Sources */,
+				602AF8C0D92A97EF00274818 /* DesignSystem.swift in Sources */,
+				98749F797A87FA814C01152C /* DeviceTab.swift in Sources */,
+				9C1FAD21DDBDA2A8F1C542C5 /* FileDragAndDrop.swift in Sources */,
+				0D5D45A52F2369B0C970853C /* FileGridView.swift in Sources */,
+				8698CC9E6BCD9E555D566392 /* FileListView.swift in Sources */,
+				FB62905C96E5422AB2AD0C29 /* Glyphs.swift in Sources */,
+				159489DA7C1A20466230F47A /* ImportModel.swift in Sources */,
+				55CE3E6C0CE3429E67E870B5 /* ImportSheet.swift in Sources */,
+				13FA9F6EBB26E48C92C1E395 /* LibMTPTransport.swift in Sources */,
+				55247DDF0B134E6C87C1E6E6 /* MainWindow.swift in Sources */,
+				DDC68FD4E050814B872F5E29 /* Onboarding.swift in Sources */,
+				926E30A3904F64979F4D52A8 /* SettingsView.swift in Sources */,
+				D30E5F8BB001C039E05BD83D /* StatusPages.swift in Sources */,
+				3445C2FEA92A2B99DE581E2C /* Support.swift in Sources */,
+				BDAED72732F9BEB80E2F03B5 /* TetherfileApp.swift in Sources */,
+				F9703D938E8E25EDE804FEA5 /* TransfersPanel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B6E86C57162D2F3CC6671735 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F0EDDB184147523A5CDA77E0 /* Tetherfile */;
+			targetProxy = 3D4E509379848073271BB296 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0245DBC2A53166819F6775F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.tetherfile.tests;
+				SDKROOT = macosx;
+				SWIFT_INCLUDE_PATHS = "$(SRCROOT)/Vendor/include/CLibMTP";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tetherfile.app/Contents/MacOS/Tetherfile";
+			};
+			name = Debug;
+		};
+		03C7A8C0FB671CDE10287B58 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/Tetherfile.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Vendor/lib\"",
+				);
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/Vendor/lib";
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.tetherfile;
+				PRODUCT_NAME = Tetherfile;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_INCLUDE_PATHS = "$(SRCROOT)/Vendor/include/CLibMTP";
+			};
+			name = Debug;
+		};
+		2ADD03453C947684D5D3DF4D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A0B879722523B58C46442F1A /* Version.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEPLOYMENT_POSTPROCESSING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				EXCLUDED_ARCHS = x86_64;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_NONISOLATED_NONSENDING_BY_DEFAULT = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		4729AE9B4D502025F0092216 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.tetherfile.tests;
+				SDKROOT = macosx;
+				SWIFT_INCLUDE_PATHS = "$(SRCROOT)/Vendor/include/CLibMTP";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tetherfile.app/Contents/MacOS/Tetherfile";
+			};
+			name = Release;
+		};
+		703C8A053EB94EF544A7C7C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A0B879722523B58C46442F1A /* Version.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				EXCLUDED_ARCHS = x86_64;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_NONISOLATED_NONSENDING_BY_DEFAULT = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		869EDA4DACF2DA0FF30E07BE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/Tetherfile.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Vendor/lib\"",
+				);
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/Vendor/lib";
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.tetherfile;
+				PRODUCT_NAME = Tetherfile;
+				SDKROOT = macosx;
+				SWIFT_INCLUDE_PATHS = "$(SRCROOT)/Vendor/include/CLibMTP";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4E28D7B8833F47FB7E9DF30D /* Build configuration list for PBXProject "Tetherfile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				703C8A053EB94EF544A7C7C8 /* Debug */,
+				2ADD03453C947684D5D3DF4D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9B9C3BAF1E01AF980726D303 /* Build configuration list for PBXNativeTarget "Tetherfile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				03C7A8C0FB671CDE10287B58 /* Debug */,
+				869EDA4DACF2DA0FF30E07BE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AE227B398326A68EB3656C55 /* Build configuration list for PBXNativeTarget "TetherfileTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0245DBC2A53166819F6775F1 /* Debug */,
+				4729AE9B4D502025F0092216 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		ECD2A8709A72D8A9FB527DC7 /* XCLocalSwiftPackageReference "Packages/TetherfileCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/TetherfileCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6E3B2240FE4B8A72D412693A /* XCRemoteSwiftPackageReference "macloving-kit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/maclovingapp-org/macloving-kit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		14941E50021D4ED4F192E082 /* MaclovingKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6E3B2240FE4B8A72D412693A /* XCRemoteSwiftPackageReference "macloving-kit" */;
+			productName = MaclovingKit;
+		};
+		1EB3D9B165C26A2F500EF9C3 /* TetherfileCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TetherfileCore;
+		};
+		4EAB9C1D5734C7764AC4F1D5 /* TetherfileCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TetherfileCore;
+		};
+		EFC2F0689FB3DCD01632C6F6 /* MaclovingOnboarding */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6E3B2240FE4B8A72D412693A /* XCRemoteSwiftPackageReference "macloving-kit" */;
+			productName = MaclovingOnboarding;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 21E8C351CD54B5B024832B7B /* Project object */;
+}

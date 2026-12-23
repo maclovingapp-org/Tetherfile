@@ -1,0 +1,14 @@
+{
+  "fill" : { "solid" : "srgb:0.36863,0.83922,0.65882,1.00000" },
+  "groups" : [
+    {
+      "name" : "ticket",
+      "layers" : [ { "glass" : false, "image-name" : "art.png", "name" : "ticket" } ],
+      "lighting" : "combined",
+      "shadow" : { "kind" : "neutral", "opacity" : 0.25 },
+      "specular" : false,
+      "translucency" : { "enabled" : false, "value" : 0 }
+    }
+  ],
+  "supported-platforms" : { "squares" : [ "macOS" ] }
+}

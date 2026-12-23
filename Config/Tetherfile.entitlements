@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- No App Sandbox (owner decision, 14 Nov 2026; see docs/DECISIONS.md, item 1). The Hardened Runtime stays on
+	     and needs no exceptions: libusb/libmtp reach the phone through IOKit, which the runtime doesn't restrict,
+	     the vendored dylibs are signed with the app's team (library validation passes), and nothing uses the
+	     camera, microphone, JIT or unsigned memory. -->
+</dict>
+</plist>

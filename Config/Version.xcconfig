@@ -1,0 +1,10 @@
+// Tetherfile version and update settings.
+
+// User-visible version (CFBundleShortVersionString). Set for each release.
+MARKETING_VERSION = 1.0.0
+// Build number (CFBundleVersion). Release builds get theirs from Macloving. Never shown in the app.
+CURRENT_PROJECT_VERSION = 1
+
+// Sparkle: MaclovingKit sets the feed (https://macloving.app/api/v1/apps/tetherfile/appcast.xml).
+// The EdDSA public key is SUPublicEDKey in project.yml; the private key is in this Mac's Keychain
+// (generate_keys --account tetherfile).
