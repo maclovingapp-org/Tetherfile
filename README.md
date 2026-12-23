@@ -126,8 +126,8 @@ Pick the **Tetherfile** scheme, choose your own team under Signing & Capabilitie
 
 - [ArchiveKit](https://macloving.app/apps/archivekit): A focused archive studio for the Mac.
 - [DietPDF](https://macloving.app/apps/dietpdf): Make PDFs smaller without losing what matters.
-- [Maestro PDF](https://macloving.app/apps/maestropdf): Read, edit and sign PDFs, all on your Mac.
-- [Mountwell](https://macloving.app/apps/mountwell): Put S3 buckets, SFTP servers and WebDAV shares in Finder's sidebar and work with them like a drive.
+- [Maestro PDF](https://github.com/maclovingapp-org/maestropdf): Read, edit and sign PDFs, all on your Mac.
+- [Mountwell](https://github.com/maclovingapp-org/Mountwell): Put S3 buckets, SFTP servers and WebDAV shares in Finder's sidebar and work with them like a drive.
 
 See [all apps](https://macloving.app/apps).
 
